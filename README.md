@@ -63,7 +63,7 @@ Built as a course assignment (EPAM). Everything is in one Colab notebook.
 .
 ├── README.md
 ├── AirQualityUCI.csv     # dataset
-└── <your_notebook>.ipynb # full analysis (rename as you like)
+└── AirQualityRegression.ipynb # full analysis
 ```
 
 ## Reference
